@@ -1,0 +1,287 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MMLUCA Security Company</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f3f3f3;
+      color: #222;
+    }
+
+    header {
+      background-color: #1f1f1f;
+      color: white;
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .whatsapp-float{
+    position:fixed;
+    width:65px;
+    height:65px;
+    bottom:25px;
+    right:25px;
+    background:#25D366;
+    color:white;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    font: size 14S;
+    box-shadow:0 6px 15px rgba(0,0,0,0.3);
+    z-index:1000;
+    transition:0.3s;
+}
+
+.whatsapp-float:hover{
+    transform:scale(1.1);
+    background:#1ebe5d;
+}
+
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #d62828;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #d62828;
+    }
+
+    .hero {
+      min-height: 85vh;
+      background: linear-gradient(rgba(20, 20, 20, 0.85), rgba(20, 20, 20, 0.85)),
+        url("https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1400&q=80");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      display: flex;
+      align-items: center;
+      padding: 0 60px;
+    }
+
+    .hero-content {
+      max-width: 650px;
+    }
+
+    .hero-content h1 {
+      font-size: 52px;
+      margin-bottom: 20px;
+      color: #ffffff;
+    }
+
+    .hero-content h1 span {
+      color: #d62828;
+    }
+
+    .hero-content p {
+      font-size: 20px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+      color: #eeeeee;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #d62828;
+      color: white;
+      padding: 14px 28px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      margin-right: 10px;
+    }
+
+    .btn:hover {
+      background-color: #b71c1c;
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border: 2px solid #d62828;
+      color: #d62828;
+    }
+
+    .btn-outline:hover {
+      background-color: #d62828;
+      color: white;
+    }
+
+    .section {
+      padding: 60px;
+      text-align: center;
+      background-color: white;
+    }
+
+    .section h2 {
+      font-size: 34px;
+      margin-bottom: 20px;
+      color: #d62828;
+    }
+
+    .section p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 18px;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 40px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background-color: #ffffff;
+      width: 280px;
+      padding: 30px;
+      border-radius: 10px;
+      border-top: 4px solid #d62828;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    }
+
+    .card h3 {
+      color: #1f1f1f;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      color: #666;
+      font-size: 16px;
+    }
+
+    footer {
+      background-color: #1f1f1f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer span {
+      color: #d62828;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        padding: 20px;
+      }
+
+      nav {
+        margin-top: 15px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 8px;
+      }
+
+      .hero {
+        padding: 40px 25px;
+        text-align: center;
+      }
+
+      .hero-content h1 {
+        font-size: 36px;
+      }
+
+      .section {
+        padding: 40px 25px;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">MMLUCA Security</div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Your Safety, <span>Our Priority</span></h1>
+
+      <p>
+        MMLUCA Security Company is a proudly black-owned security company
+        providing trusted and professional protection for homes, businesses,
+        events, and communities.
+      </p>
+
+      <a href="contact.html" class="btn">Get a Quote</a>
+      <a href="contact.html" class="btn btn-outline">Contact Us</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Welcome to MMLUCA Security Company</h2>
+
+    <p>
+      We are committed to protecting people, property, and businesses through
+      reliable security solutions, trained officers, quick response, and
+      professional service.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>24/7 Protection</h3>
+        <p>We offer reliable security services during the day and night.</p>
+      </div>
+
+      <div class="card">
+        <h3>Trained Guards</h3>
+        <p>Our officers are disciplined, alert, respectful, and professional.</p>
+      </div>
+
+      <div class="card">
+        <h3>Fast Response</h3>
+        <p>We respond quickly to keep your property and people safe.</p>
+      </div>
+    </div>
+  </section>
+
+  <a href="https://wa.me/27664184784" class="whatsapp-float" target="_blank">
+    WhatsApp
+</a>
+
+  <footer>
+    <p>© 2026 MMLUCA Security Company. All Rights Reserved.</p>
+    <p>📞 066 418 4784 | ✉️ mudzwedatm@gmail.com</p>
+</footer>
+</html>
+
